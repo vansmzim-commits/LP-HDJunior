@@ -14,7 +14,18 @@ FormDaftar/
   og.jpg          gambar pratinjau saat link dibagikan (WhatsApp, Facebook)
 ```
 
-## Pasang di VPS (Nginx)
+## Pasang otomatis (Ubuntu/Debian)
+
+Pastikan DNS `hdjunior.online` dan `www.hdjunior.online` sudah mengarah ke IP VPS, lalu di VPS:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vansmzim-commits/LP-HDJunior/main/install.sh -o install.sh
+sudo bash install.sh
+```
+
+Skrip memasang Nginx, git dan Certbot, mengambil kode ke `/var/www/hdjunior.online`, membuat konfigurasi Nginx, dan memasang HTTPS. Aman dijalankan ulang.
+
+## Pasang manual (Nginx)
 
 ```bash
 sudo mkdir -p /var/www/hdjunior.online
