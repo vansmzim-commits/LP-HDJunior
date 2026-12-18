@@ -1,70 +1,51 @@
 # Landing page HD Junior
 
-Halaman pendaftaran trial class HD Junior (Januari 2027), untuk `https://hdjunior.online/FormDaftar`.
+Halaman pendaftaran trial class HD Junior (Januari 2027): **https://hdjunior.online/FormDaftar**
 
-Halaman statis: HTML, gambar WebP, tanpa build dan tanpa backend. Formulir menyusun pesan lalu membuka WhatsApp admin (0858-9221-9991).
-
-## Isi
+Halaman statis (HTML + gambar WebP), tanpa build dan backend. Formulir menyusun pesan lalu membuka WhatsApp admin (0858-9221-9991).
 
 ```
 FormDaftar/
   index.html      halaman utama
   *.webp          foto dan logo
   favicon.png     ikon tab
-  og.jpg          gambar pratinjau saat link dibagikan (WhatsApp, Facebook)
+  og.jpg          gambar pratinjau saat link dibagikan
 ```
 
-## Pasang di VPS
+## Cara terpasang di VPS
 
-VPS sudah menjalankan web server lain di port 80/443. Jangan pasang Nginx baru. `/FormDaftar` ditambahkan lewat web server/proxy yang sudah ada.
-`install.sh` sekarang hanya mengecek (tidak mengubah apa pun): `sudo bash install.sh`.
+- Kode: `/var/www/hdjunior.online` (clone repo ini).
+- Web server: **Caddy** (`/etc/caddy/Caddyfile`), yang juga melayani aplikasi lain. Jangan pasang Nginx.
+- Di blok `hdjunior.online`, sebelum `reverse_proxy 127.0.0.1:3300`:
 
-## Contoh konfigurasi jika web server-nya Nginx
-
-```bash
-sudo mkdir -p /var/www/hdjunior.online
-cd /var/www/hdjunior.online
-sudo git clone https://github.com/vansmzim-commits/LP-HDJunior.git .
-```
-
-Blok server Nginx:
-
-```nginx
-server {
-    server_name hdjunior.online www.hdjunior.online;
-    root /var/www/hdjunior.online;
-    index index.html;
-
-    # /FormDaftar -> /FormDaftar/ agar gambar (path relatif) terbaca
-    location = /FormDaftar { return 301 /FormDaftar/; }
-
-    location /FormDaftar/ {
-        try_files $uri $uri/ /FormDaftar/index.html;
-    }
-
-    location ~* \.(webp|png|jpg)$ {
-        expires 30d;
-        add_header Cache-Control "public";
-    }
-
-    # jangan sajikan folder .git
-    location ~ /\.git { deny all; }
+```caddy
+hdjunior.online {
+        redir /FormDaftar /FormDaftar/ 308
+        handle_path /FormDaftar/* {
+                root * /var/www/hdjunior.online/FormDaftar
+                file_server
+        }
+        # ... konfigurasi lama (encode, request_body, reverse_proxy 127.0.0.1:3300) tetap
 }
 ```
 
-Lalu:
+Hanya `/FormDaftar` yang dilayani dari folder ini; path lain tetap ke aplikasi hdjunior-app (port 3300). Backup sebelum perubahan: `/etc/caddy/Caddyfile.bak-formdaftar`.
+
+Setiap mengubah Caddyfile:
 
 ```bash
-sudo nginx -t && sudo systemctl reload nginx
-sudo certbot --nginx -d hdjunior.online -d www.hdjunior.online   # HTTPS
+caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile && systemctl reload caddy
 ```
 
 ## Update halaman
 
 ```bash
-cd /var/www/hdjunior.online && sudo git pull
+git config --global --add safe.directory /var/www/hdjunior.online   # sekali saja
+git -C /var/www/hdjunior.online pull
 ```
+
+Tidak perlu reload Caddy untuk perubahan isi halaman.
 
 ## Mengganti nomor WhatsApp
 
-Cari `6285892219991` dan `0858-9221-9991` di `FormDaftar/index.html`, ganti semuanya. Nomor juga tercetak di gambar `banner.webp`.
+Cari `6285892219991` dan `0858-9221-9991` di `FormDaftar/index.html`. Nomor juga tercetak di gambar `banner.webp`.
