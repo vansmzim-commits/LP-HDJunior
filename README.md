@@ -14,18 +14,12 @@ FormDaftar/
   og.jpg          gambar pratinjau saat link dibagikan (WhatsApp, Facebook)
 ```
 
-## Pasang otomatis (Ubuntu/Debian)
+## Pasang di VPS
 
-Pastikan DNS `hdjunior.online` dan `www.hdjunior.online` sudah mengarah ke IP VPS, lalu di VPS:
+VPS sudah menjalankan web server lain di port 80/443. Jangan pasang Nginx baru. `/FormDaftar` ditambahkan lewat web server/proxy yang sudah ada.
+`install.sh` sekarang hanya mengecek (tidak mengubah apa pun): `sudo bash install.sh`.
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/vansmzim-commits/LP-HDJunior/main/install.sh -o install.sh
-sudo bash install.sh
-```
-
-Skrip memasang Nginx, git dan Certbot, mengambil kode ke `/var/www/hdjunior.online`, membuat konfigurasi Nginx, dan memasang HTTPS. Aman dijalankan ulang.
-
-## Pasang manual (Nginx)
+## Contoh konfigurasi jika web server-nya Nginx
 
 ```bash
 sudo mkdir -p /var/www/hdjunior.online
