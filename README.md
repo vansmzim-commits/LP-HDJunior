@@ -2,7 +2,7 @@
 
 Halaman pendaftaran trial class HD Junior (Januari 2027): **https://hdjunior.online/FormDaftar**
 
-Halaman statis (HTML + gambar WebP), tanpa build dan backend. Formulir menyusun pesan lalu membuka WhatsApp admin (0858-9221-9991).
+Halaman statis (HTML + gambar WebP), tanpa build dan backend. Tombol "Daftar" mengarah ke formulir pendaftaran n8n; tombol WhatsApp ke admin (0858-9221-9991).
 
 ```
 FormDaftar/
@@ -48,4 +48,4 @@ Tidak perlu reload Caddy untuk perubahan isi halaman.
 
 ## Mengganti nomor WhatsApp
 
-Cari `6285892219991` dan `0858-9221-9991` di `FormDaftar/index.html`. Nomor juga tercetak di gambar `banner.webp`.
+Cari `6285892219991` dan `0858-9221-9991` di `FormDaftar/index.html`.
