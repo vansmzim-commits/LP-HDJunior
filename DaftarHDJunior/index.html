@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B2D6B">
+<title>Pendaftaran Kelas BIMBA · HD Junior</title>
+<meta name="description" content="Daftar online Kelas BIMBA HD Junior: program belajar anak usia dini 4–6 tahun di Area Kolam Renang Pilar Mas, Sukabumi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2D6B;--navy2:#143E8A;--yel:#FFC700;--yel2:#FFF4CC;--tq:#00B6CB;--or:#FF7A00;--red:#E4002B;--grn:#63B300;--pur:#8E24AA;--soft:#EAF8FA;--ink:#14213D;--muted:#5F6B85;--line:#E3E7EF;--bg:#FFF9E8;--ok:#2E8B3A;--err:#C62828;--wa:#1F8B4C}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{font-family:'Nunito',system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,.btn,.kode b,.facts b,.ttl{font-family:'Baloo 2','Nunito',sans-serif}
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 100% 0,#1A4C9E 0,var(--navy) 60%);color:#fff;padding:22px 20px 100px}
+.hero .sp{position:absolute;pointer-events:none;color:var(--yel);opacity:.9}
+.hero .sp.a{font-size:22px;left:8%;top:22px}.hero .sp.b{font-size:14px;right:12%;top:30px;color:var(--tq)}
+.hero .sp.c{font-size:18px;right:6%;top:130px;color:var(--or)}.hero .sp.d{font-size:12px;left:14%;top:150px;color:var(--tq)}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-60px;height:120px;background:var(--yel);border-radius:50%;opacity:.95;transform:rotate(-3deg)}
+.brand{max-width:560px;margin:0 auto;position:relative;z-index:1;display:flex;justify-content:center}
+.logo{display:block;background:#fff;border-radius:22px;padding:10px 16px;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.logo img{display:block;width:230px;max-width:64vw;height:auto}
+.hero h1{position:relative;z-index:1;max-width:560px;margin:14px auto 2px;font-size:28px;line-height:1.15;font-weight:800;text-align:center}
+.hero h1 span{color:var(--yel)}
+.hero p{position:relative;z-index:1;max-width:560px;margin:0 auto;color:#D7E3F7;font-size:14px;text-align:center}
+.facts{position:relative;z-index:1;max-width:560px;margin:14px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.facts div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:8px 10px;text-align:center}
+.facts small{display:block;font-size:10.5px;color:#BFD3F2;font-weight:700;text-transform:uppercase;letter-spacing:.6px}
+.facts b{font-size:15px;white-space:nowrap;color:#fff}
+.wrap{max-width:560px;margin:-64px auto 0;padding:0 14px 120px;position:relative;z-index:2}
+.promo{display:flex;align-items:center;gap:12px;background:#fff;border:2px dashed var(--red);border-radius:16px;padding:10px 14px;margin-bottom:12px;box-shadow:0 8px 20px rgba(16,24,40,.08)}
+.promo .tag{background:var(--red);color:#fff;font-weight:800;font-size:11px;border-radius:8px;padding:4px 8px;text-transform:uppercase;letter-spacing:.5px;flex:none}
+.promo s{color:var(--muted);font-size:13px}
+.promo b{font-family:'Baloo 2',sans-serif;color:var(--red);font-size:20px;line-height:1}
+.card{background:#fff;border-radius:20px;box-shadow:0 12px 32px rgba(16,24,40,.09),0 1px 2px rgba(16,24,40,.05);overflow:hidden;border-top:6px solid var(--yel)}
+.prog{padding:16px 22px 0}
+.prog .top{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:var(--muted);font-weight:700}
+.prog .top b{color:var(--navy);font-size:13px}
+.bar{height:8px;background:#EEF0F6;border-radius:99px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:33%;background:linear-gradient(90deg,var(--tq),var(--grn),var(--yel),var(--or));border-radius:99px;transition:width .35s ease}
+.dots{display:flex;gap:6px;margin-top:10px}
+.dots span{flex:1;font-size:11px;color:#98A2B3;font-weight:700;text-align:center}
+.dots span.on{color:var(--navy)}
+form{padding:6px 22px 24px}
+.step{display:none;animation:in .3s ease}
+.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.step h2{font-size:21px;margin:12px 0 0;color:var(--navy);line-height:1.2}
+.step .sub{color:var(--muted);font-size:13px;margin:2px 0 4px}
+.f{margin-top:16px}
+label.l{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+label.l em{font-style:normal;color:var(--red)}
+label.l small{font-weight:600;color:var(--muted)}
+input[type=text],input[type=tel],select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:2px solid #D5DAE4;border-radius:14px;padding:12px 14px;outline:none;transition:border-color .15s,box-shadow .15s;appearance:none;-webkit-appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235F6B85' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--tq);box-shadow:0 0 0 4px rgba(0,182,203,.18)}
+.hint{font-size:12.5px;color:var(--muted);margin-top:5px}
+.hint.ok{color:var(--ok);font-weight:700}
+.hint.warn{color:#9A5B00;font-weight:700}
+.e{display:none;font-size:12.5px;color:var(--err);margin-top:6px;font-weight:600}
+.bad input,.bad select,.bad textarea{border-color:var(--err)}
+.bad .e{display:block}
+.bad .opts label{border-color:#F2B8B5}
+.row3{display:grid;grid-template-columns:1fr 1.4fr 1.2fr;gap:8px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts{display:grid;gap:8px}
+.opts.c2{grid-template-columns:1fr 1fr}
+.opts.c3{grid-template-columns:1fr 1fr 1fr}
+.opts.c4{grid-template-columns:repeat(4,1fr)}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{display:flex;align-items:center;gap:10px;border:2px solid #D5DAE4;border-radius:14px;padding:11px 13px;cursor:pointer;font-weight:700;font-size:14px;transition:all .15s;min-height:50px;background:#fff}
+.opts.c3 label,.opts.c4 label{flex-direction:column;gap:2px;justify-content:center;text-align:center;padding:10px 6px}
+.opts label i{width:18px;height:18px;border-radius:50%;border:2px solid #98A2B3;flex:none;position:relative}
+.opts input[type=checkbox]+label i{border-radius:5px}
+.opts label small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.opts input:checked+label{border-color:var(--navy);background:var(--yel2);box-shadow:inset 0 0 0 1px var(--navy)}
+.opts input:checked+label i{border-color:var(--navy)}
+.opts input:checked+label i:after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--navy)}
+.opts input[type=checkbox]:checked+label i:after{border-radius:2px}
+.ic{font-size:22px;line-height:1}
+.note{margin-top:10px;background:#FFF7E0;border:1px solid #F5D46E;color:#6B4A00;border-radius:14px;padding:11px 14px;font-size:13px}
+.check{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding:14px;border:2px solid var(--line);border-radius:14px;cursor:pointer;font-size:13.5px}
+.check input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--navy);flex:none}
+.bad.check{border-color:var(--err)}
+.sum{background:var(--soft);border-radius:14px;padding:12px 16px;margin-top:16px;font-size:13px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px dashed #BFE3E9}
+.sum div:last-child{border:0}
+.sum span{color:var(--muted)}
+.sum b{text-align:right;font-weight:700}
+.fee{margin-top:14px;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px}
+.fee .ttl{font-weight:800;color:var(--navy);font-size:15px;margin-bottom:4px}
+.fee div{display:flex;justify-content:space-between;padding:3px 0;gap:10px}
+.fee span{color:var(--muted)}
+.fee b{text-align:right}
+.fee s{color:var(--muted);font-weight:600;margin-right:6px}
+.fee .pr{color:var(--red)}
+.fee .fas{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.fas span{background:var(--yel2);color:var(--navy);border-radius:10px;padding:6px 8px;font-weight:700;font-size:12px;text-align:center}
+.nav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 14px calc(12px + env(safe-area-inset-bottom));z-index:5}
+.nav .in{max-width:560px;margin:0 auto;display:flex;gap:10px}
+.btn{font-weight:700;font-size:17px;border:0;border-radius:14px;height:52px;cursor:pointer;transition:transform .05s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn.back{flex:0 0 100px;background:#fff;border:2px solid #D5DAE4;color:var(--ink)}
+.btn.next{flex:1;background:var(--navy);color:var(--yel)}
+.btn.next:hover{background:var(--navy2)}
+.btn[disabled]{opacity:.6;pointer-events:none}
+.foot{text-align:center;font-size:12px;color:#8A93A8;margin-top:18px;line-height:1.6}
+.foot a{color:var(--navy);font-weight:700;text-decoration:none}
+.done{display:none;padding:26px 22px 26px;text-align:center}
+.done .ok{width:68px;height:68px;border-radius:50%;background:var(--yel);color:var(--navy);display:grid;place-items:center;margin:0 auto 12px;font-size:34px}
+.done h2{margin:0 0 4px;font-size:24px;color:var(--navy)}
+.done p{color:var(--muted);margin:0 0 18px;font-size:14px}
+.kode{background:var(--navy);color:#fff;border-radius:16px;padding:14px;margin-bottom:18px}
+.kode small{display:block;font-size:11px;letter-spacing:1.6px;color:var(--yel);text-transform:uppercase;font-weight:800}
+.kode b{font-size:24px;letter-spacing:1.2px}
+.steps2{text-align:left;counter-reset:s;margin:0 0 18px;padding:0;list-style:none}
+.steps2 li{counter-increment:s;position:relative;padding:0 0 14px 40px;font-size:14px}
+.steps2 li:before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--yel);color:var(--navy);font-weight:800;font-size:13px;display:grid;place-items:center}
+.steps2 small{display:block;color:var(--muted);font-size:12.5px}
+.wa{display:none;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:800;border-radius:14px;height:52px;font-size:15px}
+.ghost{display:flex;align-items:center;justify-content:center;margin-top:10px;height:48px;border-radius:14px;border:2px solid #D5DAE4;color:var(--ink);font-weight:800;text-decoration:none;font-size:14px;background:#fff;width:100%;font-family:inherit;cursor:pointer}
+.err-box{display:none;margin-top:14px;background:#FDECEC;color:var(--err);border-radius:14px;padding:12px 14px;font-size:13px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="sp a">✦</span><span class="sp b">●</span><span class="sp c">★</span><span class="sp d">●</span>
+  <div class="brand"><div class="logo"><img src="data:image/webp;base64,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" alt="HD Junior · Teman Belajar, Bertumbuh dan Berkarakter" width="230" height="135"></div></div>
+  <h1>Pendaftaran <span>Kelas BIMBA</span></h1>
+  <p>Program belajar anak usia dini. 3 langkah singkat, sekitar 2 menit.</p>
+  <div class="facts"><div><small>Usia</small><b>4–6 tahun</b></div><div><small>Metode</small><b>Student Centre</b></div><div><small>Lokasi</small><b>Pilar Mas</b></div></div>
+</header>
+
+<main class="wrap">
+  <div class="promo"><span class="tag">Promo</span><div><s>Rp400.000</s><br><b>Rp250.000<small style="font-size:13px">/bulan</small></b></div><div style="font-size:12.5px;color:var(--muted);margin-left:auto;text-align:right">Promo spesial<br>pendaftaran sekarang!</div></div>
+  <div class="card">
+    <div class="prog" id="prog">
+      <div class="top"><b id="ptitle">Langkah 1 dari 3</b><span id="pname">Data anak</span></div>
+      <div class="bar"><i id="pbar"></i></div>
+      <div class="dots"><span class="on">Anak</span><span>Belajar &amp; seragam</span><span>Orang tua</span></div>
+    </div>
+
+    <form id="f" novalidate autocomplete="on">
+      <section class="step on">
+        <h2>Data calon siswa 🧒</h2>
+        <p class="sub">Satu formulir untuk satu anak. Mau daftarkan kakak/adiknya juga? Setelah selesai ada tombol daftarkan anak lain.</p>
+        <div class="f" data-req="text" data-min="3">
+          <label class="l" for="nama_anak">Nama lengkap anak <em>*</em></label>
+          <input type="text" id="nama_anak" name="nama_anak" placeholder="Contoh: Muhammad Rafa Alfarizi">
+          <div class="e">Tulis nama lengkap anak (minimal 3 huruf).</div>
+        </div>
+        <div class="f">
+          <label class="l" for="nama_panggilan">Nama panggilan <small>(opsional)</small></label>
+          <input type="text" id="nama_panggilan" name="nama_panggilan" placeholder="Contoh: Rafa">
+        </div>
+        <div class="f" data-req="radio" data-name="jenis_kelamin">
+          <label class="l">Jenis kelamin <em>*</em></label>
+          <div class="opts c2">
+            <input type="radio" name="jenis_kelamin" id="j1" value="Laki-laki"><label for="j1"><i></i>👦 Laki-laki</label>
+            <input type="radio" name="jenis_kelamin" id="j2" value="Perempuan"><label for="j2"><i></i>👧 Perempuan</label>
+          </div>
+          <div class="e">Pilih jenis kelamin.</div>
+        </div>
+        <div class="f" data-req="dob" id="dobbox">
+          <label class="l">Tanggal lahir anak <em>*</em></label>
+          <div class="row3">
+            <select id="tgl" aria-label="Tanggal"><option value="">Tgl</option></select>
+            <select id="bln" aria-label="Bulan"><option value="">Bulan</option></select>
+            <select id="thn" aria-label="Tahun"><option value="">Tahun</option></select>
+          </div>
+          <div class="hint" id="usiahint">Program HD Junior untuk anak usia 4–6 tahun.</div>
+          <div class="e" id="dobe">Lengkapi tanggal, bulan, dan tahun lahir.</div>
+        </div>
+        <div class="f">
+          <label class="l" for="sekolah">Sekolah / PAUD / TK saat ini <small>(opsional)</small></label>
+          <input type="text" id="sekolah" name="sekolah" placeholder="Contoh: TK Aisyiyah 2, atau belum sekolah">
+        </div>
+      </section>
+
+      <section class="step">
+        <h2>Belajar &amp; seragam 📚</h2>
+        <p class="sub">Membantu guru menyiapkan kelas yang pas untuk si kecil.</p>
+        <div class="f" data-req="radio" data-name="waktu_belajar">
+          <label class="l">Waktu belajar yang diinginkan <em>*</em></label>
+          <div class="opts c3">
+            <input type="radio" name="waktu_belajar" id="w1" value="Pagi"><label for="w1"><span class="ic">🌤️</span>Pagi</label>
+            <input type="radio" name="waktu_belajar" id="w2" value="Siang"><label for="w2"><span class="ic">☀️</span>Siang</label>
+            <input type="radio" name="waktu_belajar" id="w3" value="Sore"><label for="w3"><span class="ic">🌇</span>Sore</label>
+          </div>
+          <div class="hint">Jadwal pasti dikonfirmasi admin lewat WhatsApp.</div>
+          <div class="e">Pilih waktu belajar.</div>
+        </div>
+        <div class="f">
+          <label class="l">Yang sudah bisa dilakukan anak <small>(boleh pilih lebih dari satu)</small></label>
+          <div class="opts c2">
+            <input type="checkbox" name="kemampuan" id="k1" value="Mengenal huruf"><label for="k1"><i></i>🔤 Mengenal huruf</label>
+            <input type="checkbox" name="kemampuan" id="k2" value="Mengenal angka"><label for="k2"><i></i>🔢 Mengenal angka</label>
+            <input type="checkbox" name="kemampuan" id="k3" value="Menulis nama sendiri"><label for="k3"><i></i>✏️ Menulis nama</label>
+            <input type="checkbox" name="kemampuan" id="k4" value="Mewarnai / menggambar"><label for="k4"><i></i>🖍️ Mewarnai</label>
+            <input type="checkbox" name="kemampuan" id="k5" value="Membaca suku kata"><label for="k5"><i></i>📖 Baca suku kata</label>
+            <input type="checkbox" name="kemampuan" id="k6" value="Belum, mulai dari awal"><label for="k6"><i></i>🌱 Mulai dari awal</label>
+          </div>
+        </div>
+        <div class="f">
+          <label class="l">Harapan Ayah/Bunda <small>(boleh pilih lebih dari satu)</small></label>
+          <div class="opts c2">
+            <input type="checkbox" name="tujuan" id="t1" value="Siap masuk SD"><label for="t1"><i></i>🎒 Siap masuk SD</label>
+            <input type="checkbox" name="tujuan" id="t2" value="Bisa baca, tulis, hitung"><label for="t2"><i></i>📝 Calistung</label>
+            <input type="checkbox" name="tujuan" id="t3" value="Lebih percaya diri"><label for="t3"><i></i>⭐ Percaya diri</label>
+            <input type="checkbox" name="tujuan" id="t4" value="Mandiri & berkarakter baik"><label for="t4"><i></i>💛 Mandiri &amp; berkarakter</label>
+          </div>
+        </div>
+        <div class="f" data-req="radio" data-name="ukuran_baju">
+          <label class="l">Ukuran kaos &amp; rompi anak <em>*</em></label>
+          <div class="opts c4">
+            <input type="radio" name="ukuran_baju" id="u1" value="S"><label for="u1">S<small>±3–4 th</small></label>
+            <input type="radio" name="ukuran_baju" id="u2" value="M"><label for="u2">M<small>±4–5 th</small></label>
+            <input type="radio" name="ukuran_baju" id="u3" value="L"><label for="u3">L<small>±5–6 th</small></label>
+            <input type="radio" name="ukuran_baju" id="u4" value="XL"><label for="u4">XL<small>±6–7 th</small></label>
+          </div>
+          <div class="hint">Kaos program &amp; rompi sudah termasuk fasilitas siswa. Ukuran bisa dicek ulang saat datang.</div>
+          <div class="e">Pilih ukuran baju.</div>
+        </div>
+      </section>
+
+      <section class="step">
+        <h2>Data orang tua 👨‍👩‍👧</h2>
+        <p class="sub">Konfirmasi jadwal dan info kelas dikirim lewat WhatsApp.</p>
+        <div class="f" data-req="text" data-min="3">
+          <label class="l" for="nama_ortu">Nama orang tua / wali <em>*</em></label>
+          <input type="text" id="nama_ortu" name="nama_ortu" autocomplete="name" placeholder="Contoh: Bunda Siti Aminah">
+          <div class="e">Tulis nama (minimal 3 huruf).</div>
+        </div>
+        <div class="f" data-req="tel">
+          <label class="l" for="nomor_wa">Nomor WhatsApp orang tua <em>*</em></label>
+          <input type="tel" id="nomor_wa" name="nomor_wa" inputmode="numeric" autocomplete="tel" placeholder="0812 3456 7890">
+          <div class="e">Nomor WhatsApp tidak valid (10–13 angka, diawali 08).</div>
+        </div>
+        <div class="row2">
+          <div class="f" data-req="text" data-min="3">
+            <label class="l" for="domisili">Domisili <em>*</em></label>
+            <input type="text" id="domisili" name="domisili" autocomplete="address-level2" placeholder="Baros, Kota Sukabumi">
+            <div class="e">Tulis kecamatan/kota.</div>
+          </div>
+          <div class="f" data-req="select">
+            <label class="l" for="tahu_dari">Tahu dari <em>*</em></label>
+            <select id="tahu_dari" name="tahu_dari"><option value="">Pilih…</option><option>Iklan Facebook/Instagram</option><option>TikTok</option><option>WhatsApp</option><option>Brosur / banner</option><option>Teman / keluarga</option><option>Saat ke kolam renang Pilar Mas</option><option>Lainnya</option></select>
+            <div class="e">Pilih salah satu.</div>
+          </div>
+        </div>
+        <div class="f">
+          <label class="l" for="catatan">Catatan untuk guru <small>(opsional)</small></label>
+          <textarea id="catatan" name="catatan" placeholder="Contoh: anak masih pemalu, alergi makanan tertentu, atau pertanyaan lain"></textarea>
+        </div>
+        <div class="sum" id="sum"></div>
+        <div class="fee">
+          <div class="ttl">Biaya program</div>
+          <div><span>Biaya administrasi (sekali)</span><b>Rp350.000</b></div>
+          <div><span>SPP bulanan</span><b><s>Rp400.000</s><span class="pr">Rp250.000</span></b></div>
+          <div><span>Paket program</span><b>Minimal 6 bulan</b></div>
+          <div class="fas"><span>👕 Kaos program</span><span>🦺 Rompi</span><span>📘 Buku pegangan ortu</span><span>📒 Buku latihan</span></div>
+        </div>
+        <label class="check" data-req="check"><input type="checkbox" id="setuju"><span>Data yang saya isi benar, saya sudah membaca info biaya, dan bersedia dihubungi admin HD Junior lewat WhatsApp.</span></label>
+        <div class="err-box" id="errbox">Pendaftaran belum terkirim. Periksa koneksi internet lalu coba lagi.</div>
+      </section>
+    </form>
+
+    <div class="done" id="done">
+      <div class="ok">★</div>
+      <h2 id="dnama">Pendaftaran diterima!</h2>
+      <p id="dsub">Admin HD Junior akan menghubungi lewat WhatsApp untuk konfirmasi jadwal. Simpan kode di bawah ini.</p>
+      <div class="kode"><small>Kode pendaftaran</small><b id="dkode">HDJ-000000</b></div>
+      <ol class="steps2">
+        <li><b>Tunggu konfirmasi admin</b><small>Admin mengonfirmasi jadwal kelas (pilihan: <span id="dwaktu">-</span>) lewat WhatsApp.</small></li>
+        <li><b>Datang ke kelas</b><small>Lokasi di Area Kolam Renang Pilar Mas. Sampaikan ke petugas gerbang bahwa akan ke kelas HD Junior.</small></li>
+        <li><b>Bayar administrasi Rp350.000</b><small>Sekali di awal. SPP promo Rp250.000/bulan, paket minimal 6 bulan.</small></li>
+      </ol>
+      <a class="wa" id="walink" href="#" target="_blank" rel="noopener">Konfirmasi lewat WhatsApp</a>
+      <button class="ghost" type="button" id="lagi">+ Daftarkan anak lain</button>
+    </div>
+  </div>
+  <div class="foot">HD Junior · Pilar Mas Group<br>Area Kolam Renang Pilar Mas, Baros, Kota Sukabumi<br><a href="https://wa.me/6285721122647" target="_blank" rel="noopener">WhatsApp Fiska 0857-2112-2647</a><br>Data hanya dipakai untuk proses pendaftaran.</div>
+</main>
+
+<nav class="nav" id="nav"><div class="in"><button class="btn back" id="back" type="button">Kembali</button><button class="btn next" id="next" type="button">Lanjut</button></div></nav>
+
+<script>
+(function(){
+var WA_ADMIN='6285721122647';
+var BASE=location.pathname.replace(/\/$/,''),POST_URL=BASE+'/kirim';
+var f=document.getElementById('f'),steps=[].slice.call(document.querySelectorAll('.step')),cur=0,N=steps.length;
+var back=document.getElementById('back'),next=document.getElementById('next');
+var bln=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+var tgl=document.getElementById('tgl'),bl=document.getElementById('bln'),th=document.getElementById('thn');
+for(var d=1;d<=31;d++)tgl.add(new Option(d,d));
+bln.forEach(function(n,i){bl.add(new Option(n,i+1))});
+var now=new Date(),y=now.getFullYear();for(var t=y-2;t>=y-9;t--)th.add(new Option(t,t));
+function val(n){var el=f.elements[n];if(!el)return'';if(el.length&&el[0]&&(el[0].type==='radio'||el[0].type==='checkbox')){var a=[];for(var i=0;i<el.length;i++)if(el[i].checked)a.push(el[i].value);return a.join(', ')}if(el.type==='checkbox')return el.checked?el.value:'';return(el.value||'').trim()}
+function digits(s){return(s||'').replace(/\D/g,'')}
+function telOk(s){var d=digits(s);if(d.indexOf('62')===0)d='0'+d.slice(2);return /^08\d{8,11}$/.test(d)}
+function umur(){if(!(tgl.value&&bl.value&&th.value))return null;var b=new Date(+th.value,+bl.value-1,+tgl.value);var a=now.getFullYear()-b.getFullYear(),m=now.getMonth()-b.getMonth();if(m<0||(m===0&&now.getDate()<b.getDate()))a--;
+ var bt=(now.getFullYear()-b.getFullYear())*12+now.getMonth()-b.getMonth();if(now.getDate()<b.getDate())bt--;return{th:a,bl:bt-a*12}}
+function check(box){var r=box.getAttribute('data-req'),ok=true;
+ if(r==='radio')ok=!!val(box.getAttribute('data-name'));
+ else if(r==='select')ok=!!box.querySelector('select').value;
+ else if(r==='text')ok=box.querySelector('input,textarea').value.trim().length>=(+box.getAttribute('data-min')||1);
+ else if(r==='dob'){var u=umur(),h=document.getElementById('usiahint'),e=document.getElementById('dobe');
+  if(u===null){ok=false;e.textContent='Lengkapi tanggal, bulan, dan tahun lahir.';h.className='hint';h.innerHTML='Program HD Junior untuk anak usia 4–6 tahun.'}
+  else if(u.th<3||u.th>7){ok=false;e.textContent='Usia anak '+u.th+' tahun. Kelas HD Junior untuk usia 4–6 tahun. Hubungi admin bila ingin bertanya.';h.className='hint';h.innerHTML=''}
+  else{var txt='Usia anak: '+u.th+' tahun '+u.bl+' bulan';if(u.th>=4&&u.th<=6){h.className='hint ok';h.innerHTML=txt+' ✓'}else{h.className='hint warn';h.innerHTML=txt+' · admin akan mengecek kelas yang pas'}}}
+ else if(r==='tel')ok=telOk(box.querySelector('input').value);
+ else if(r==='check')ok=box.querySelector('input').checked;
+ box.classList.toggle('bad',!ok);return ok}
+function stepOk(i){var bad=null;[].forEach.call(steps[i].querySelectorAll('[data-req]'),function(b){if(!check(b)&&!bad)bad=b});if(bad){bad.scrollIntoView({behavior:'smooth',block:'center'})}return !bad}
+f.addEventListener('change',function(e){if(cur===N-1)summary();var b=e.target.closest('[data-req]');if(!b)return;if(b.id==='dobbox'){if(b.classList.contains('bad')||(tgl.value&&bl.value&&th.value))check(b)}else if(b.classList.contains('bad'))check(b)});
+f.addEventListener('input',function(e){if(cur===N-1)summary();var b=e.target.closest('[data-req]');if(b&&b.classList.contains('bad'))check(b)});
+var names=['Data anak','Belajar & seragam','Orang tua & kirim'];
+function show(i){steps.forEach(function(s,k){s.classList.toggle('on',k===i)});cur=i;
+ document.getElementById('ptitle').textContent='Langkah '+(i+1)+' dari '+N;document.getElementById('pname').textContent=names[i];
+ document.getElementById('pbar').style.width=Math.round((i+1)*100/N)+'%';
+ [].forEach.call(document.querySelectorAll('.dots span'),function(s,k){s.classList.toggle('on',k<=i)});
+ back.style.display=i===0?'none':'';next.textContent=i===N-1?'Kirim Pendaftaran':'Lanjut';
+ if(i===N-1)summary();window.scrollTo({top:0,behavior:'smooth'})}
+function judul(s){return s.toLowerCase().replace(/\s+/g,' ').replace(/(^|\s)\S/g,function(c){return c.toUpperCase()})}
+function summary(){var u=umur();var rows=[['Anak',judul(val('nama_anak'))],['Usia',u?u.th+' th '+u.bl+' bln':''],['Jenis kelamin',val('jenis_kelamin')],['Waktu belajar',val('waktu_belajar')],['Ukuran baju',val('ukuran_baju')],['Orang tua',judul(val('nama_ortu'))],['WhatsApp',val('nomor_wa')]];
+ document.getElementById('sum').innerHTML=rows.map(function(r){return'<div><span>'+r[0]+'</span><b>'+String(r[1]||'-').replace(/</g,'&lt;')+'</b></div>'}).join('')}
+back.onclick=function(){if(cur>0)show(cur-1)};
+next.onclick=function(){if(!stepOk(cur))return;if(cur<N-1)return show(cur+1);kirim()};
+function qs(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
+function kirim(){next.disabled=true;next.textContent='Mengirim…';document.getElementById('errbox').style.display='none';
+ var p2=function(n){return(n<10?'0':'')+n};
+ var body={nama_anak:val('nama_anak'),nama_panggilan:val('nama_panggilan'),jenis_kelamin:val('jenis_kelamin'),tanggal_lahir:th.value+'-'+p2(+bl.value)+'-'+p2(+tgl.value),
+  sekolah:val('sekolah'),waktu_belajar:val('waktu_belajar'),kemampuan:val('kemampuan'),tujuan:val('tujuan'),ukuran_baju:val('ukuran_baju'),
+  nama_ortu:val('nama_ortu'),nomor_wa:val('nomor_wa'),domisili:val('domisili'),tahu_dari:val('tahu_dari'),catatan:val('catatan'),persetujuan:'ya',
+  sumber_link:[qs('utm_source')||qs('src'),qs('utm_campaign')].filter(Boolean).join(' / ')||document.referrer.slice(0,120)};
+ fetch(POST_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+ .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(r){if(!r||!r.kode)throw 0;selesai(r,body)})
+ .catch(function(){next.disabled=false;next.textContent='Kirim Pendaftaran';document.getElementById('errbox').style.display='block'})}
+function selesai(r,b){f.style.display='none';document.getElementById('prog').style.display='none';document.getElementById('nav').style.display='none';
+ var d=document.getElementById('done');d.style.display='block';
+ var pn=judul(b.nama_panggilan||(b.nama_anak||'').split(' ')[0]);
+ var w=judul(b.nama_ortu||'Ayah/Bunda').split(' ');var sap=/^(Ibu|Bu|Bapak|Pak|Bunda|Ayah|Mama|Papa|Umi|Abi|Teh|Kang)$/.test(w[0])&&w[1]?w[0]+' '+w[1]:'Ayah/Bunda '+w[0];
+ document.getElementById('dnama').textContent='Terima kasih, '+sap+'!';
+ document.getElementById('dsub').textContent='Pendaftaran '+pn+' di HD Junior sudah kami terima. Admin akan menghubungi lewat WhatsApp untuk konfirmasi jadwal.';
+ document.getElementById('dkode').textContent=r.kode;
+ document.getElementById('dwaktu').textContent=(b.waktu_belajar||'-').toLowerCase();
+ if(WA_ADMIN){var a=document.getElementById('walink');a.style.display='flex';a.href='https://wa.me/'+WA_ADMIN+'?text='+encodeURIComponent('Halo Admin HD Junior, saya sudah daftar online Kelas BIMBA untuk '+judul(b.nama_anak)+'. Kode: '+r.kode+'.')}
+ window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('lagi').onclick=function(){var keep={nama_ortu:val('nama_ortu'),nomor_wa:val('nomor_wa'),domisili:val('domisili'),tahu_dari:val('tahu_dari')};
+ f.reset();for(var k in keep){var el=f.elements[k];if(el)el.value=keep[k]}
+ [].forEach.call(document.querySelectorAll('.bad'),function(x){x.classList.remove('bad')});var h=document.getElementById('usiahint');h.className='hint';h.innerHTML='Program HD Junior untuk anak usia 4–6 tahun.';
+ next.disabled=false;document.getElementById('done').style.display='none';f.style.display='';document.getElementById('prog').style.display='';document.getElementById('nav').style.display='';show(0)};
+var ic=document.createElement('link');ic.rel='icon';ic.href="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0B2D6B"/><text x="16" y="23" font-size="20" text-anchor="middle" fill="#FFC700">★</text></svg>');document.head.appendChild(ic);
+show(0);
+})();
+</script>
+</body>
+</html>
