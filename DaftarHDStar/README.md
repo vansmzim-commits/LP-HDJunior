@@ -12,4 +12,4 @@ Halaman ini adalah form di **https://daftarsiswahd.pilarmas.online/**. Kode asli
 Semua isian, nama field, validasi, alamat kirim (`/kirim`), isi data yang dikirim, dan tautan WhatsApp sama persis.
 
 ## Memasang
-Ganti HTML yang sekarang disajikan di `daftarsiswahd.pilarmas.online` dengan `index.html` ini. Logo tetap diambil dari alamat `/logo` seperti sebelumnya. `logo.webp`/`logo.png` (640 px, latar transparan) disediakan kalau logo di server mau diganti dengan versi yang lebih tajam.
+Ganti HTML yang sekarang disajikan di `daftarsiswahd.pilarmas.online` dengan `index.html` ini. Logo ditanam langsung di dalam HTML (tidak lagi diambil dari `/logo`), supaya selalu tampil di semua browser. `logo.webp`/`logo.png` (640 px, latar transparan) adalah file sumbernya.
